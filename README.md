@@ -13,5 +13,24 @@
 </p>
 <img src="images/RTAL_Studio_4.jpg" width="900">
 </p>
-<img src="images/RTAL_MiniAmused.jpg" width="900">
+<table>
+  <tr>
+    <td><img src="images/RTAL_MiniAmused_Enclosure.png" width="240"></td>
+    <td><img src="images/RTAL_MIDI_Looper_Enclosure.jpg" width="240"></td>
+    <td><img src="images/RTAL_Miosaurus_Enclosure.jpg" width="240"></td>
+    <td><img src="images/RTAL_Drumtronique_Enclosure.jpg" width="240"></td>
+  </tr>
+  <tr>
+    <td><img src="images/RTAL_Drumtronique-S_Enclosure.jpg" width="240"></td>
+    <td><img src="images/RTAL_Erreger_Enclosure.jpg" width="240"></td>
+    <td><img src="images/RTAL_ESQ_Enclosure.png" width="240"></td>
+    <td><img src="images/RTAL_Orbitron_Enclosure.png" width="240"></td>
+  </tr>
+  <tr>
+    <td><img src="images/RTAL_POPS-14_Enclosure.jpg" width="240"></td>
+    <td><img src="images/RTAL_Elektromat_Enclosure.png" width="240"></td>
+    <td><img src="images/RTAL_Syntech_Enclosure.png" width="240"></td>
+    <td><img src="images/RTAL_HQ_Flanger_Enclosure.png" width="240"></td>
+  </tr>
+</table>
 </p>
